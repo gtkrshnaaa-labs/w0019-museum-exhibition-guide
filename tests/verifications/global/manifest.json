@@ -2,16 +2,16 @@
   "schema": "verification-global-manifest/v2",
   "status": "verified",
   "score": 100,
-  "updated_at": "2026-12-16T12:40:11.503563Z",
+  "updated_at": "2026-12-16T21:59:29.889668Z",
   "project": "Museum Ostara of Modern and Ancient Art",
   "packages": [
     {
       "id": "task-002-museum-exhibition-guide",
       "path": "tasks/task-002-museum-exhibition-guide",
-      "revision": 1,
+      "revision": 2,
       "score": 100,
       "evidence": "17/17",
-      "seal": "fbe32f975f7a5330cc6d8cd3d2b394ed8002f8985542edd158280f766fd70920"
+      "seal": "39c8f23c6163a199bbf8db2ac7ed8f41483f02bbb174ab21b33a312bd429160a"
     }
   ],
   "totals": {
@@ -22,5 +22,5 @@
     "tests_total": 11,
     "accessibility_violations": 0
   },
-  "seal": "4e86aa27638a25469713b1b8ff2ed5156ccfbd440cff9e244af0e894d40a181e"
+  "seal": "46fc96fbc1147a98e1fc987dec380c0f1407ffc9fc9f2f3f608ca57d22a66239"
 }

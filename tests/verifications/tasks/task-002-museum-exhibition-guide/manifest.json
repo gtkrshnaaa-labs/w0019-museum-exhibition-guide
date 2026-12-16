@@ -26,16 +26,16 @@
     "title": "Museum Ostara of Modern and Ancient Art complete site from PRD",
     "summary": "Design stock museum guide site with exhibition program, collection highlights, visitor info, and exhibition plan tray.",
     "status": "verified",
-    "revision": 1,
-    "created_at": "2026-12-16T12:40:10.501885Z",
-    "sealed_at": "2026-12-16T12:40:10.501885Z"
+    "revision": 2,
+    "created_at": "2026-12-16T21:59:27.807350Z",
+    "sealed_at": "2026-12-16T21:59:27.807350Z"
   },
   "project": {
     "name": "Museum Ostara of Modern and Ancient Art",
     "path": "w0019-museum-exhibition-guide",
     "branch": "devv",
-    "commit": "82aee9ea13f90f8718bc58c9e740dddaf9608d04",
-    "task_file": "tasks/003-unique-original-redesign.md"
+    "commit": "14be39d1047d458b36c4b4565d93fd6102c0eb82",
+    "task_file": "tasks/003-redesign-unique-layout-and-sections.md"
   },
   "environment": {
     "delivery": "Static site plus Docker nginx bundle",
@@ -50,8 +50,8 @@
   "tests": {
     "command": "npx playwright test --config tests/playwright.config.js",
     "spec": "tests/e2e/site.spec.js",
-    "expected": 11,
-    "passed": 11,
+    "expected": 10,
+    "passed": 10,
     "failed": 0,
     "flaky": 0
   },
@@ -76,7 +76,7 @@
     {
       "id": "home-desktop",
       "file": "01-home-desktop.jpg",
-      "relativePath": "screenshots/run-001/01-home-desktop.jpg",
+      "relativePath": "screenshots/run-002/01-home-desktop.jpg",
       "state": "desktop",
       "page": "/",
       "feature": "home",
@@ -90,13 +90,13 @@
       "reviewVerdict": "pass",
       "issues": [],
       "recommendations": [],
-      "sha256": "9dc5bd293e340b9640efb96ce6ff7891392e26a382dee66d81a007377f5a9c08",
-      "bytes": 379861
+      "sha256": "57d007dc778a70b02dccf9c0d485257d0a12a86bea3bdcd68d854c8ddbc4cf53",
+      "bytes": 388730
     },
     {
       "id": "home-mobile",
       "file": "02-home-mobile.jpg",
-      "relativePath": "screenshots/run-001/02-home-mobile.jpg",
+      "relativePath": "screenshots/run-002/02-home-mobile.jpg",
       "state": "mobile",
       "page": "/",
       "feature": "home",
@@ -110,13 +110,13 @@
       "reviewVerdict": "pass",
       "issues": [],
       "recommendations": [],
-      "sha256": "0dd6bdac2741fb7347351a4e91534e61ef3ba9131337c818813e34e8dac0341b",
-      "bytes": 277495
+      "sha256": "f7b039fe87f08b5cb08226482c840a872489c0e0217289612cca1c706cb04a30",
+      "bytes": 285931
     },
     {
       "id": "catalog-desktop",
       "file": "03-catalog-desktop.jpg",
-      "relativePath": "screenshots/run-001/03-catalog-desktop.jpg",
+      "relativePath": "screenshots/run-002/03-catalog-desktop.jpg",
       "state": "desktop",
       "page": "/pages/exhibitions.html",
       "feature": "catalog",
@@ -130,13 +130,13 @@
       "reviewVerdict": "pass",
       "issues": [],
       "recommendations": [],
-      "sha256": "337eb0e6da306e3bce50d5542ee8b461dc704bcb175e9dec027bc167d46998e2",
-      "bytes": 275706
+      "sha256": "e3f0879c7f9f96e5d0e4ea176b45ced379b1239353af90875af60b64ddc60f87",
+      "bytes": 271093
     },
     {
       "id": "catalog-mobile",
       "file": "04-catalog-mobile.jpg",
-      "relativePath": "screenshots/run-001/04-catalog-mobile.jpg",
+      "relativePath": "screenshots/run-002/04-catalog-mobile.jpg",
       "state": "mobile",
       "page": "/pages/exhibitions.html",
       "feature": "catalog",
@@ -150,13 +150,13 @@
       "reviewVerdict": "pass",
       "issues": [],
       "recommendations": [],
-      "sha256": "bb32a67fa8db709c867b33a5cfa7e2537f53b55590b738e970f5a5deb19efc57",
-      "bytes": 209754
+      "sha256": "e24bf7d05450f60ff3be9a84f5af0c0f31225ed4a9c37aa33a29ee23b4885963",
+      "bytes": 167616
     },
     {
       "id": "catalog-search-results",
       "file": "05-catalog-search-results.jpg",
-      "relativePath": "screenshots/run-001/05-catalog-search-results.jpg",
+      "relativePath": "screenshots/run-002/05-catalog-search-results.jpg",
       "state": "search results",
       "page": "/pages/exhibitions.html",
       "feature": "search",
@@ -170,13 +170,13 @@
       "reviewVerdict": "pass",
       "issues": [],
       "recommendations": [],
-      "sha256": "2d9a74cae22e94a40004ba90c39a2e92b267c7ef1638af620936d8865beea32f",
-      "bytes": 119044
+      "sha256": "dc753661aa3bfd9691852f1856962d60f9b88b43e2f4b97eacb2182f901d7693",
+      "bytes": 114836
     },
     {
       "id": "catalog-filter",
       "file": "06-catalog-filter.jpg",
-      "relativePath": "screenshots/run-001/06-catalog-filter.jpg",
+      "relativePath": "screenshots/run-002/06-catalog-filter.jpg",
       "state": "filter applied",
       "page": "/pages/exhibitions.html",
       "feature": "filter",
@@ -190,13 +190,13 @@
       "reviewVerdict": "pass",
       "issues": [],
       "recommendations": [],
-      "sha256": "1357139410cc3f287dc7ebf5b9ba1ba564306cc17e62949777edf7bc751228ae",
-      "bytes": 158848
+      "sha256": "7c7b16221499ecdf925e88ea07892fa604b091fb534dc173df41523eef462f6b",
+      "bytes": 161170
     },
     {
       "id": "catalog-empty-state",
       "file": "07-catalog-empty-state.jpg",
-      "relativePath": "screenshots/run-001/07-catalog-empty-state.jpg",
+      "relativePath": "screenshots/run-002/07-catalog-empty-state.jpg",
       "state": "empty state",
       "page": "/pages/exhibitions.html",
       "feature": "search",
@@ -210,13 +210,13 @@
       "reviewVerdict": "pass",
       "issues": [],
       "recommendations": [],
-      "sha256": "9b55863ac7f1a5cfdb91b758257321dcec69a4b088809900c438f6885e55f658",
-      "bytes": 125517
+      "sha256": "0ead657f0dacdf6321e126e3b8c637c5f6b389e93657c3a7a94437335a71b389",
+      "bytes": 112333
     },
     {
       "id": "catalog-quick-look-modal",
       "file": "08-catalog-quick-look-modal.jpg",
-      "relativePath": "screenshots/run-001/08-catalog-quick-look-modal.jpg",
+      "relativePath": "screenshots/run-002/08-catalog-quick-look-modal.jpg",
       "state": "modal open",
       "page": "/pages/exhibitions.html",
       "feature": "quick look dialog",
@@ -230,13 +230,13 @@
       "reviewVerdict": "pass",
       "issues": [],
       "recommendations": [],
-      "sha256": "8fddadd59e7e9e0261fff22376989963023614ae59a14e1a27d95c7cd610f45a",
-      "bytes": 103330
+      "sha256": "f2ff8cb0190fa34605cd546b17e1c21c2071f637c7984a73192d2a0118e716bc",
+      "bytes": 128151
     },
     {
       "id": "tray-empty-desktop",
       "file": "09-tray-empty-desktop.jpg",
-      "relativePath": "screenshots/run-001/09-tray-empty-desktop.jpg",
+      "relativePath": "screenshots/run-002/09-tray-empty-desktop.jpg",
       "state": "empty drawer",
       "page": "/pages/exhibitions.html",
       "feature": "tray drawer",
@@ -250,13 +250,13 @@
       "reviewVerdict": "pass",
       "issues": [],
       "recommendations": [],
-      "sha256": "7a701d495494b0a32ef1139840145cc0d5c0657e6a0049ce2b5b2a93e4d0e538",
-      "bytes": 85931
+      "sha256": "6e265b4631ba586e7a0ea56b9013c4731e27f208ea10fe8cad10a86f47b4cea4",
+      "bytes": 114709
     },
     {
       "id": "tray-filled-desktop",
       "file": "10-tray-filled-desktop.jpg",
-      "relativePath": "screenshots/run-001/10-tray-filled-desktop.jpg",
+      "relativePath": "screenshots/run-002/10-tray-filled-desktop.jpg",
       "state": "filled drawer",
       "page": "/pages/exhibitions.html",
       "feature": "tray drawer",
@@ -270,13 +270,13 @@
       "reviewVerdict": "pass",
       "issues": [],
       "recommendations": [],
-      "sha256": "f61636acab7a1fecbed874c358379b9cbd66c50d432a13cb53633e667562b12f",
-      "bytes": 84718
+      "sha256": "0337c9142f80eb1543187adb21c3e82e0c32a56bd31862b9516aadb10c37c2e3",
+      "bytes": 110811
     },
     {
       "id": "catalog-favorites",
       "file": "11-catalog-favorites.jpg",
-      "relativePath": "screenshots/run-001/11-catalog-favorites.jpg",
+      "relativePath": "screenshots/run-002/11-catalog-favorites.jpg",
       "state": "favorite saved",
       "page": "/pages/exhibitions.html",
       "feature": "favorites",
@@ -290,13 +290,13 @@
       "reviewVerdict": "pass",
       "issues": [],
       "recommendations": [],
-      "sha256": "5d82e6c536e88b4d365df3e8d6b20fb8d34f15a964cb66d3d4ef0d16699aa1dc",
-      "bytes": 277776
+      "sha256": "798067c24ad0fe1bb02c086a00e94f50fac0899b6807aad595fc679768d8599d",
+      "bytes": 287437
     },
     {
       "id": "detail-desktop",
       "file": "12-detail-desktop.jpg",
-      "relativePath": "screenshots/run-001/12-detail-desktop.jpg",
+      "relativePath": "screenshots/run-002/12-detail-desktop.jpg",
       "state": "desktop",
       "page": "/pages/exhibitions/clay-and-cobalt.html",
       "feature": "item detail",
@@ -310,13 +310,13 @@
       "reviewVerdict": "pass",
       "issues": [],
       "recommendations": [],
-      "sha256": "dbc209256b92a17e2ede07d597134a6d3c5359ee0a91f11cdd2db4f749804b22",
-      "bytes": 226697
+      "sha256": "09eab2fb28fe0abcf64840d9b28b7dcd87cc327918a4b5b1e306407d5c2e70ad",
+      "bytes": 207867
     },
     {
       "id": "detail-mobile",
       "file": "13-detail-mobile.jpg",
-      "relativePath": "screenshots/run-001/13-detail-mobile.jpg",
+      "relativePath": "screenshots/run-002/13-detail-mobile.jpg",
       "state": "mobile",
       "page": "/pages/exhibitions/clay-and-cobalt.html",
       "feature": "item detail",
@@ -330,13 +330,13 @@
       "reviewVerdict": "pass",
       "issues": [],
       "recommendations": [],
-      "sha256": "2903f8f0afc18d28289e38a0f7e433e3baa2c85dd752d34cceee5840207c305c",
-      "bytes": 182540
+      "sha256": "50b283eb08f95668719c19bfd31fa0e54c82d766e395626ecb0ae897ec2c3566",
+      "bytes": 159073
     },
     {
       "id": "journal-index",
       "file": "14-journal-index.jpg",
-      "relativePath": "screenshots/run-001/14-journal-index.jpg",
+      "relativePath": "screenshots/run-002/14-journal-index.jpg",
       "state": "desktop",
       "page": "/pages/journal.html",
       "feature": "journal index",
@@ -350,13 +350,13 @@
       "reviewVerdict": "pass",
       "issues": [],
       "recommendations": [],
-      "sha256": "a04798232d6076e0fe8d79686ac3b09e6a2cafb178b5a5fd8ab535cacea6ac22",
-      "bytes": 221701
+      "sha256": "ac5495f719071b15dbb6ef822be043b3e52810d098630facc1ab70e255929555",
+      "bytes": 186583
     },
     {
       "id": "journal-post",
       "file": "15-journal-post.jpg",
-      "relativePath": "screenshots/run-001/15-journal-post.jpg",
+      "relativePath": "screenshots/run-002/15-journal-post.jpg",
       "state": "desktop",
       "page": "/pages/journal/displaying-small-objects.html",
       "feature": "journal article",
@@ -370,13 +370,13 @@
       "reviewVerdict": "pass",
       "issues": [],
       "recommendations": [],
-      "sha256": "8c9ccdaa47510733271aceb0297cf1b631ad8ee063cbb3c0c5e8650c5d1d4034",
-      "bytes": 140833
+      "sha256": "ac0e4797d4f91d7e00eb92608be5b406f423e8652315c8e4edb2ea1cc40ed630",
+      "bytes": 161024
     },
     {
       "id": "galleries-desktop",
       "file": "16-galleries-desktop.jpg",
-      "relativePath": "screenshots/run-001/16-galleries-desktop.jpg",
+      "relativePath": "screenshots/run-002/16-galleries-desktop.jpg",
       "state": "desktop",
       "page": "/pages/galleries.html",
       "feature": "galleries",
@@ -390,13 +390,13 @@
       "reviewVerdict": "pass",
       "issues": [],
       "recommendations": [],
-      "sha256": "9268a4e807c7b8828d7294cabd865f75b49e6e069ae8730e729ae48c7f8804c2",
-      "bytes": 158274
+      "sha256": "a14f0431bb60cf88fe26c9f53a95a493b5477942817f091abe8abcc7355e8486",
+      "bytes": 142535
     },
     {
       "id": "visit-desktop",
       "file": "17-visit-desktop.jpg",
-      "relativePath": "screenshots/run-001/17-visit-desktop.jpg",
+      "relativePath": "screenshots/run-002/17-visit-desktop.jpg",
       "state": "desktop",
       "page": "/pages/visit.html",
       "feature": "visit",
@@ -410,20 +410,20 @@
       "reviewVerdict": "pass",
       "issues": [],
       "recommendations": [],
-      "sha256": "535a08ae725860089e6934647b55634170e782273cd4f8c876cf25688ba2aaa7",
-      "bytes": 161841
+      "sha256": "d8ebed1d51ab335209478eadca7ed9e0ae51e5b686e157b94501adc1e91c649f",
+      "bytes": 142830
     }
   ],
   "latest": {
-    "runId": "run-001",
-    "revision": 1,
+    "runId": "run-002",
+    "revision": 2,
     "status": "verified",
     "packageScore": 100,
     "score": 100,
-    "runAt": "2026-12-16T12:40:10.501885Z",
-    "markdownSha256": "b404dfe8cc305662787d81c0ea1d3e7ad9bc46e30246d67c6940c2b99dab8b19",
-    "pdfSha256": "364d8a0cfe31a4604eb578fd156d353a7fd028c69974b3d6b3bdabb81738436a",
-    "seal": "fbe32f975f7a5330cc6d8cd3d2b394ed8002f8985542edd158280f766fd70920"
+    "runAt": "2026-12-16T21:59:27.807350Z",
+    "markdownSha256": "1ce0f0ebc8d35f486f68bb2506fe10c7c0733da2901bdfb1487d9471f6d9f1ac",
+    "pdfSha256": "e01b1d8b24e66eff71bb3abad226cd94bd84fd528d68a5d45ebbd10588caa4d0",
+    "seal": "39c8f23c6163a199bbf8db2ac7ed8f41483f02bbb174ab21b33a312bd429160a"
   },
   "summary": {
     "total": 17,
@@ -442,11 +442,19 @@
       "runId": "run-001",
       "date": "2026-12-16T12:40:10.501885Z",
       "summary": "Initial sealed verification package with 17 reviewed screenshots."
+    },
+    {
+      "revision": 2,
+      "status": "verified",
+      "score": 100,
+      "runId": "run-002",
+      "date": "2026-12-16T21:59:27.807350Z",
+      "summary": "Revision 2 replaces the shared template with a bespoke original design and recaptures 17 reviewed screenshots."
     }
   ],
   "seal": {
     "algorithm": "sha256",
-    "digest": "fbe32f975f7a5330cc6d8cd3d2b394ed8002f8985542edd158280f766fd70920",
+    "digest": "39c8f23c6163a199bbf8db2ac7ed8f41483f02bbb174ab21b33a312bd429160a",
     "covers": "scope, run, revision, status, package score, screenshot hashes and scores"
   }
 }
