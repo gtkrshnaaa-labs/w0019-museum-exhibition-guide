@@ -1,0 +1,15 @@
+{
+  "schema": "verification-index/v1",
+  "project": "Museum Ostara of Modern and Ancient Art",
+  "updated_at": "2026-12-16T12:40:11.503563Z",
+  "packages": [
+    {
+      "id": "task-002-museum-exhibition-guide",
+      "path": "tasks/task-002-museum-exhibition-guide",
+      "status": "verified",
+      "revision": 1,
+      "score": 100,
+      "seal": "fbe32f975f7a5330cc6d8cd3d2b394ed8002f8985542edd158280f766fd70920"
+    }
+  ]
+}
