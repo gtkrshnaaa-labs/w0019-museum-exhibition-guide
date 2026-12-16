@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <base href="../" />
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Visit | Museum Ostara</title>
+    <meta name="description" content="Design stock museum guide site with exhibition program, collection highlights, visitor info, and exhibition plan tray." />
+    <meta name="author" content="gtkrshnaaa" />
+    <meta name="creator" content="gtkrshnaaa" />
+    <meta name="publisher" content="gtkrshnaaa" />
+    <link rel="author" href="https://github.com/gtkrshnaaa" />
+    <meta name="theme-color" content="#ffffff" />
+    <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,600;12..96,800&family=Public+Sans:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="src/styles/site.css" />
+  </head>
+  <body data-page="visit" data-nav="visit">
+    <a href="#main-content" class="skip-link">Skip to content</a>
+    <header id="site-header" class="site-header"></header>
+
+    <main id="main-content" class="page-main" tabindex="-1">
+      <section class="page-hero">
+        <p class="eyebrow">Plan a visit</p>
+        <h1>Timed tickets, a courtyard, and a reading room.</h1>
+        <p class="lede">The museum is open Tuesday to Sunday. Tickets are timed every half hour and entry is included in all exhibitions.</p>
+      </section>
+      <section class="section info-section" aria-label="Visit">
+        <div class="info-block">
+          <h2>Opening hours</h2>
+          <p>Tuesday to Sunday 10:00 to 18:00, with late opening until 20:00 on the last Friday of the month.</p>
+          <ul class="info-list"><li>Closed Monday</li><li>Late Friday until 20:00</li><li>Reading room and cafe free to enter</li></ul>
+        </div>
+        <div class="info-block">
+          <h2>Finding us</h2>
+          <p>1 Ostara Square, in the old textile hall by the river. The main entrance is step-free and the courtyard garden has level access.</p>
+          <div class="info-cards"><article class="info-card"><h3>Metro</h3><p>Ostara Square, three minutes on foot.</p></article><article class="info-card"><h3>Bicycle</h3><p>Racks in the courtyard beside the cafe.</p></article><article class="info-card"><h3>Quiet hour</h3><p>Wednesday 10:00 to 11:00 with lowered sound.</p></article></div>
+        </div>
+        <div class="info-block">
+          <h2>Tickets and groups</h2>
+          <p>Book a timed entry slot online or at the desk. Groups of ten or more should book a week ahead, and school groups enter through the side courtyard door.</p>
+        </div>
+      </section>
+    </main>
+
+    <footer id="site-footer" class="site-footer"></footer>
+    <div id="item-modal" class="modal-backdrop" aria-hidden="true"></div>
+    <div id="tray-drawer" class="drawer-backdrop" aria-hidden="true"></div>
+    <div id="live-toast" class="live-toast" role="status" aria-live="polite" aria-atomic="true"></div>
+
+    <script src="src/data/site.data.js" defer></script>
+    <script src="src/data/items.data.js" defer></script>
+    <script src="src/data/blog.data.js" defer></script>
+    <script src="src/state/store.js" defer></script>
+    <script src="src/lib/focus-trap.js" defer></script>
+    <script src="src/components/cards.js" defer></script>
+    <script src="src/components/header.js" defer></script>
+    <script src="src/components/footer.js" defer></script>
+    <script src="src/components/modal.js" defer></script>
+    <script src="src/components/drawer.js" defer></script>
+    <script src="src/pages/home.js" defer></script>
+    <script src="src/pages/catalog.js" defer></script>
+    <script src="src/pages/detail.js" defer></script>
+    <script src="src/pages/journal.js" defer></script>
+    <script src="src/pages/info.js" defer></script>
+    <script src="src/main.js" defer></script>
+  </body>
+</html>
